@@ -1,0 +1,1269 @@
+{
+  "generator": "REA 7.0.0 + Ghidra 12.2 (arm64 Mach-O slices)",
+  "policy": "Custom non-DRM business/architecture modules only; excludes 3rd-party open-source libraries, DRM/license verification, cookie/credential extraction, and SSL pinning bypasses.",
+  "totals": {
+    "files": 99,
+    "functions_emitted": 2050,
+    "functions_omitted": 8
+  },
+  "suites": {
+    "Public_KidsAutov4": {
+      "AppstoreUtils.dylib": {
+        "sha256": "60587b472d0743d973ece10c4474817c34d3114f8d2114bb296f9e49a3fe440d",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/AppstoreUtils.dylib/FrameworkManager.c",
+            "module": "FrameworkManager",
+            "role": "",
+            "emitted": 9,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4ed5c99a606a8adae8e3b1836d399398666414f01e8fbda2fcaddcfc93eea09d"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/AppstoreUtils.dylib/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_1484a4ac6361508af30514f64dec203c42b90693b303a9052b55aa107dc216ee",
+              "ev_2d5861685b8470d8d206d78130daff6d6ac85bae319724d86ce2cfbcc51ac4e8"
+            ]
+          }
+        ]
+      },
+      "DaemonHelper": {
+        "sha256": "afa38807a7c8e11ba15a7af05fde7af7c0f3356dd53e183bdfdff7217a3e19f8",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/DaemonHelper/Daemon_Helper.c",
+            "module": "Daemon_Helper",
+            "role": "",
+            "emitted": 5,
+            "omitted": 1,
+            "omitted_details": [
+              {
+                "name": "Daemon_Helper::DumpCookieAppKeychains:n3LCzwKkSHR9UaUB7GUnlwg8:",
+                "address": "0x100009110",
+                "reason": "DumpCookieAppKeychains"
+              }
+            ],
+            "evidence_ids": [
+              "ev_81f89c38aa6cf58784158ae30b0c0673f632e5adc6aeba076d55e8fe7ac916a9"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/DaemonHelper/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 1,
+            "omitted": 1,
+            "omitted_details": [
+              {
+                "name": "FUN_100009058",
+                "address": "0x100009058",
+                "reason": "CookiesAppKeychains"
+              }
+            ],
+            "evidence_ids": [
+              "ev_7269558f06a539da0933db8e3d5f9dd209c705d63651c22363959108cb66e362",
+              "ev_da28751bd1a7e1d7a7a1dbe601aee4384d0a67ce54deb7b642abfe26fd1a0533"
+            ]
+          }
+        ]
+      },
+      "KidsInfoHelper": {
+        "sha256": "7f0f6e6e49d3059b6b1a04df528dcbc283d10d64d40d267d7167dc150300021d",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/KidsInfoHelper/bVjCpMWpQHspuKeThwrzI3.c",
+            "module": "bVjCpMWpQHspuKeThwrzI3",
+            "role": "KidsInfoHelper Mach service & 4x256 KiB shared-memory broker",
+            "emitted": 84,
+            "omitted": 1,
+            "omitted_details": [
+              {
+                "name": "bVjCpMWpQHspuKeThwrzI3::glr9gICGtPVUTbyNagFj",
+                "address": "0x1000330a4",
+                "reason": "L8ikEoKl7DGpRSNqboZdYv"
+              }
+            ],
+            "evidence_ids": [
+              "ev_f03836470f4a38585a4e24d097616abae48660bda47d32a8d0f5a0e84f57f53f"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsInfoHelper/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_d219e5080122780415cc67ca02b2110dd02f997ba38485eb650b98c6b7f27b5a",
+              "ev_d88c9a5d2ead86d1a9fbce1fa2fa85c1381190c42f9f6f8244c0706fe2b30113"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsInfoHelper/jEB3dOZGETOMHsXRHB9ZRba.c",
+            "module": "jEB3dOZGETOMHsXRHB9ZRba",
+            "role": "Locale/language/IMSI/device dictionary synthesizer",
+            "emitted": 5,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_8ed16c3202350adc97ae5af5a6668f589333361479e27be512345024e6501f32"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsInfoHelper/jMgNoGPwtvd5qkl7NY.c",
+            "module": "jMgNoGPwtvd5qkl7NY",
+            "role": "Fake Apple plist generator (*_Fake.plist)",
+            "emitted": 10,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_52e2be63d0ff004287a319b12a52572c211359a20904bb204dcceea8b9d1db4b"
+            ]
+          }
+        ]
+      },
+      "KidsTweakHelper.dylib": {
+        "sha256": "7dd60879844b53e0b512687c45e3c6d1c19b85c54fbb9bce1a3e3fa602dfe034",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/Anna_Capture.c",
+            "module": "Anna_Capture",
+            "role": "",
+            "emitted": 12,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_6a92134083c39c0a692b50029cec477696460669c47984df63f5b567064eb102"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/Anna_KillApps.c",
+            "module": "Anna_KillApps",
+            "role": "",
+            "emitted": 16,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_8611f7cf56b1d884f293712599f69c1a0f6d3f8a9ab6ab98f4b1afc651e48b25"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/K4dJxu9TsuDoiMtez9.c",
+            "module": "K4dJxu9TsuDoiMtez9",
+            "role": "AirPlay mirroring controller (com.kids.airplaycontroller)",
+            "emitted": 21,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a9c5d37653bd709617ba079b10a97e873b74759abfd15103d78dd878b3c22f91"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/L8B9gDSy6J0tHSjPZ2Hrer.c",
+            "module": "L8B9gDSy6J0tHSjPZ2Hrer",
+            "role": "UI view hierarchy inspector & message dispatcher",
+            "emitted": 18,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_edfa5215f1879841fdcf453deb50db0fcf63b860fd6c4c98d5631ab4980df39c"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/PassThroughWindow.c",
+            "module": "PassThroughWindow",
+            "role": "",
+            "emitted": 5,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_f7c50ca0301caa945fe6af885332fc76cc163996d0a712ea58a10c6103b15c32"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/RyX8wlHgr2jhChgROSqco8.c",
+            "module": "RyX8wlHgr2jhChgROSqco8",
+            "role": "Accessibility / UI hierarchy dumper by PID",
+            "emitted": 4,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0e54961e048377c0652f6ab3d0c9dabc68c5b02e0b21c2caa9e3de280c7bea51"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/SafariToolsMessageHandler.c",
+            "module": "SafariToolsMessageHandler",
+            "role": "",
+            "emitted": 1,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_98012b92553c2def30958ca1b85fb59114e64e54406efbf8b579e21929d41af7"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/ShadowUtils.c",
+            "module": "ShadowUtils",
+            "role": "",
+            "emitted": 6,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_fbb470427e2e28b12c18932d400eded4be68d9b1e77c43cd4b87bbf6933d71c0"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/WebRTCSymbolFinder.c",
+            "module": "WebRTCSymbolFinder",
+            "role": "",
+            "emitted": 10,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_397ce855a15aa66f326da92baf3580470f994ffab4319452fdd07ab8225c1122"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0edca9504cf7b3ebbc3f3d9710ac5780b30f251f48bf6ad4f4c13472e9c23a01",
+              "ev_72bcaa4b66c5fbeefe37a1ac144f2712c82a02450489211335ee0250e7b7064f",
+              "ev_88042fddaefc097981e51abd888402724718f1b9446b1db32abc2c69dc43b2cf"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/KidsTweakHelper.dylib/lXbUVslk97NUlKZeWB.c",
+            "module": "lXbUVslk97NUlKZeWB",
+            "role": "Shared-memory app-version cache & filter controller",
+            "emitted": 29,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_847aee163758c496ad2646225dde0dc5f1a4ee826e9d78ec4811ba53c5ab5b15"
+            ]
+          }
+        ]
+      },
+      "Kids_AutoFLEX.dylib": {
+        "sha256": "be9332153d601f2c8125312fc1336132ffbea3e6a88c887e5f9d8fd93b2690aa",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/Kids_AutoFLEX.dylib/AutoFLEX.c",
+            "module": "AutoFLEX",
+            "role": "",
+            "emitted": 4,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_e536740db1c7e90cbb9476682ef8196ffa019cfc45626b0ceaad188a33a029dc"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/Kids_AutoFLEX.dylib/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 1,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_ac0559b599470f79bb0228a81a14ee78a9b8be32f6500813094744b1d020a1d0"
+            ]
+          }
+        ]
+      },
+      "Kids_DeviceProof.dylib": {
+        "sha256": "d3cd7e5ae6ca9077fcff2620ab9a63835f1a2e3ddd2c891038ad0aeafb4ae1f2",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/Kids_DeviceProof.dylib/AnnaLocationCore.c",
+            "module": "AnnaLocationCore",
+            "role": "CoreLocation & CoreMotion trajectory/heading simulator",
+            "emitted": 86,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_e636691c828a034aaadc1e213cfdf46a88234c7968be936e6ca06dc7dc047b90"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/Kids_DeviceProof.dylib/CallStackInspector.c",
+            "module": "CallStackInspector",
+            "role": "",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_3634ad1a7dde9e1bd741748a4fd9c5f8ad1672f16d4675d439ac44b2c6b0fc83"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/Kids_DeviceProof.dylib/FakeAttitude.c",
+            "module": "FakeAttitude",
+            "role": "",
+            "emitted": 6,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_cb88b5a3c82533184c2f9ced5794a9e459b9d9defbd0864947836307a63e1cc8"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/Kids_DeviceProof.dylib/FakeHelperReplace.c",
+            "module": "FakeHelperReplace",
+            "role": "",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_f19e268bd4712a2095724481249e8a0981f9d66bee3dd9447c0291bbf0a15599"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/Kids_DeviceProof.dylib/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_04638620a99f171eb6e6d93a9ee46eb49ece0d050cef3017492efac474f05ec7",
+              "ev_23f886f29cef6ae428cd0255ec711bd5ac3e3a25b5341913d40d4f91f8b1298d",
+              "ev_d9f658f16e6c0889e3c57f70568b7857a3089f8a0511b40956b9576617b7b98e"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/Kids_DeviceProof.dylib/umR8al9xGGllwpVyb.c",
+            "module": "umR8al9xGGllwpVyb",
+            "role": "Kids_DeviceProof shared-memory reader & ~160 spoof getters",
+            "emitted": 197,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a6de559c1e14040070a2e72f8dc740170b57f47b0eed5735d0df48585a5739f9"
+            ]
+          }
+        ]
+      },
+      "kidsdaemon": {
+        "sha256": "781ffcdec1a20000b32a1a57af4604cc9e08eb92d1b49590640610c5aafd9e09",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/AU6EVQKyPgDcJnhLxvyuaQwD.c",
+            "module": "AU6EVQKyPgDcJnhLxvyuaQwD",
+            "role": "Root shell / posix_spawn / permissions / app path utilities",
+            "emitted": 50,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_6fb68b3e9a60eb6b0dc287abb353fb69b055caf31ef1b551b403d79ef0ae4051"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/Anna_RRSManager.c",
+            "module": "Anna_RRSManager",
+            "role": "",
+            "emitted": 12,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_39b5b7d1e6c2b3e7dce24c6d206ad46d56ec10f0e5c7f127c9db02e1dd74a291"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/E1F1Xa3mxL6rbNmIZ.c",
+            "module": "E1F1Xa3mxL6rbNmIZ",
+            "role": "Async filesystem copy/tar/removal & LaunchServices helper",
+            "emitted": 67,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_5a5e1b62d2cb9f44cb13eeba2983cf133e7a49cf2517251973ef250ea590a3c0"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/EyvTG9iG6cdspE2KyEPu.c",
+            "module": "EyvTG9iG6cdspE2KyEPu",
+            "role": "",
+            "emitted": 9,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_214f5d56ee7284372cd60c029b6f5cf3706f7297abfb7e920d390c5e9207165a"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/FrameworkManager.c",
+            "module": "FrameworkManager",
+            "role": "",
+            "emitted": 9,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_032a1c5cc3262daa9306c44b8e2ecb017a7fadbb13f2b5e724c71d8cfd382c01"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/H9Da0FAK72NORI8P5zrFsRzG.c",
+            "module": "H9Da0FAK72NORI8P5zrFsRzG",
+            "role": "RRS application & system restore engine",
+            "emitted": 45,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_1cbc90a5933ca1dadc55f99cb757f9b729d49dc956720a86b2ec3a296e5072b8"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/JC0iTSf04XcICz7cDi.c",
+            "module": "JC0iTSf04XcICz7cDi",
+            "role": "Core kidsdaemon orchestrator (TCP :2702 + HTTP :16688 + IPC dispatch)",
+            "emitted": 189,
+            "omitted": 3,
+            "omitted_details": [
+              {
+                "name": "JC0iTSf04XcICz7cDi::D0TNwmAvxkdkcK228x9mLdeD:n3LCzwKkSHR9UaUB7GUnlwg8:",
+                "address": "0x100024220",
+                "reason": "Kids_Authenticate"
+              },
+              {
+                "name": "JC0iTSf04XcICz7cDi::LQKwq4i6PxgvCsx5Dva:DBcgSwKsciCgGjrZbtZ1V:",
+                "address": "0x100029814",
+                "reason": "SafariCookie"
+              },
+              {
+                "name": "JC0iTSf04XcICz7cDi::pushCookiestoHostDB",
+                "address": "0x10004b2d8",
+                "reason": "pushCookiestoHostDB"
+              }
+            ],
+            "evidence_ids": [
+              "ev_6de2b8c8ab3815fb174836030f6004b57ed04ae448fa1115b6874fa263e84d1e"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/KIDSRequestAPI.c",
+            "module": "KIDSRequestAPI",
+            "role": "",
+            "emitted": 9,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_5ca1d50186dd7f78385dbbfda151ba103ea70204861c93f97f7d702be2dd0a59"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/KIDSSCProxyManager.c",
+            "module": "KIDSSCProxyManager",
+            "role": "",
+            "emitted": 4,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_387682e89b8ade0eca57a9fd2adfd68c55f50ff6d46e4fba26adb7fe54fd1766"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/KidsIPAExtensionv2.c",
+            "module": "KidsIPAExtensionv2",
+            "role": "",
+            "emitted": 72,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_d44a65d15a60e7c6031d44fa0a87b69faeadd98473fecdcfa3a2e3919e9e0444"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/PsmucfEEft7DBkjC.c",
+            "module": "PsmucfEEft7DBkjC",
+            "role": "",
+            "emitted": 6,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a86afdda6944c928468973384cbc012e2678cdd33cc2339df9674e38732abf4f"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/QZahxYzFNkwijEr1g.c",
+            "module": "QZahxYzFNkwijEr1g",
+            "role": "Entitlements extractor & dynamic ldid re-signer for DaemonHelper",
+            "emitted": 10,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a418ba54e50dc1fddc5d768da6664e915e1c53c910e45a6be7d8c44ed443d80e"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/RTFdqqS9oGQOVwHxxCqaYcn1.c",
+            "module": "RTFdqqS9oGQOVwHxxCqaYcn1",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_2106c33cfcb9127864a25a1e04074b63c5e32abe89c1079134d0f2f0e906a031"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/Route_Info.c",
+            "module": "Route_Info",
+            "role": "",
+            "emitted": 8,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4bc0791323b68f62a12552c177ff372a2a5276eaeddc88f8447d5cd6fa1cdd55"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/RvSWmUY9SjxzJZtl9A0PE.c",
+            "module": "RvSWmUY9SjxzJZtl9A0PE",
+            "role": "IP geolocation & fake region/locale synthesizer",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_9beac41e6d50f6cd194f5e10f4ce22c7344ba442b2a68e41b2d1b11c4f4c394a"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/RyX8wlHgr2jhChgROSqco8.c",
+            "module": "RyX8wlHgr2jhChgROSqco8",
+            "role": "Accessibility / UI hierarchy dumper by PID",
+            "emitted": 4,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_66edb2efec5978b06be599a874c9a36d6adf53f8c7a04499a2e722e58e999290"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/SSNetworkInfo.c",
+            "module": "SSNetworkInfo",
+            "role": "",
+            "emitted": 13,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_3dc0eab89dacff4909f471f46a4a6e7337f3030f2b4084c90cd7ed0e6e48ae9c"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/TTSystemProxyManager.c",
+            "module": "TTSystemProxyManager",
+            "role": "",
+            "emitted": 13,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_fa751851eb4740a618bec88aecc2f0c356f11de419087216e136f8c9e1e54ea6"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/VAN7SbuPNrc1uT8j.c",
+            "module": "VAN7SbuPNrc1uT8j",
+            "role": "CFSocket IPv4 TCP automation server (port 2702 / 0x0a8e)",
+            "emitted": 13,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_d7a20c413de63692ae8254f8b4e949c1fb76aebc3fecc0598a54c4baef2e63ad"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/XZ4wk8R7QP9bcakUtwVc.c",
+            "module": "XZ4wk8R7QP9bcakUtwVc",
+            "role": "Virtual IOHID touch/swipe/keyboard/mouse event injector",
+            "emitted": 46,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_1c778e85e152670a631db4e8987828fb0148a4487c8ca57092005ef9d5f06467"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/ZLib_HandleData.c",
+            "module": "ZLib_HandleData",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_5e1fec30e53f60624030f87fe1415ca7ac522b6e6447ca71a36e4c476c6f060a"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_896c665f0920b1402158c256abb447a5f0d7ce80aedab8823c7110df516f7f1a",
+              "ev_9556456aa57460b182073abb88cbf3b1bdb331cb983f7dd99f96b5e7bd7552e6",
+              "ev_afa4cd1683a1421d8c14b3af8e49a1ad4c00eb83f67f49c69de72d5ed0797782"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/iMnjeAnYpWXERCpD5AiQ.c",
+            "module": "iMnjeAnYpWXERCpD5AiQ",
+            "role": "GCDWebServer HTTP REST API wrapper (port 16688, 21 GET routes)",
+            "emitted": 15,
+            "omitted": 1,
+            "omitted_details": [
+              {
+                "name": "iMnjeAnYpWXERCpD5AiQ::loginFromUserAccount:",
+                "address": "0x10007d090",
+                "reason": "loginFromUserAccount"
+              }
+            ],
+            "evidence_ids": [
+              "ev_97efd03fd44535af4fcb92122dcb0ee9f749b2df275c1c3d80385d907e6cd863"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/kids_Sessions.c",
+            "module": "kids_Sessions",
+            "role": "",
+            "emitted": 24,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_b020728b5b3d29028d20481a588bcbd7724b2f1082b500620dd1b13054d1cd09"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/kids_utilities.c",
+            "module": "kids_utilities",
+            "role": "",
+            "emitted": 37,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_88922403cf5e73f009c7c9e592baac74d61e9ebe95a1b43fc5573b0030a7f7ff"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/old_sessions.c",
+            "module": "old_sessions",
+            "role": "",
+            "emitted": 23,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_723b40d0848cca7342867adf3e0920529da699b28813ee9e7ad2207885c35ca9"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/old_utilities.c",
+            "module": "old_utilities",
+            "role": "",
+            "emitted": 36,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_ceb63879173343cadb8477e35f6d8da5fdbdaad12e27cdc6421d2b549a5a3110"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/pngPJ211TMqcDTaY7xYEP.c",
+            "module": "pngPJ211TMqcDTaY7xYEP",
+            "role": "GCDAsyncSocket RRS upload/download transfer client",
+            "emitted": 42,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0db45206028fb280bfa8b46cb918e7c198f445d1d5c5f6b078d744cec45993c7"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/qVuZpkLvdBNj8Jf1yjM.c",
+            "module": "qVuZpkLvdBNj8Jf1yjM",
+            "role": "App container / cache / IDFA wipe engine (AnnaWipe)",
+            "emitted": 64,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4c51107cf42dc457f6631e8bb80047bd0cf19b51b1a8565162fa9ddbb83ce76c"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/uYg1GBcNWY4u2EQrbiZDE.c",
+            "module": "uYg1GBcNWY4u2EQrbiZDE",
+            "role": "TCP stream framing & HID dispatch connection handler",
+            "emitted": 22,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_e776423ef88198021241028371ebe55663f03962751ecf0d99090b4edd62d529"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/wTrgEwQ4MPd5N2SUi.c",
+            "module": "wTrgEwQ4MPd5N2SUi",
+            "role": "TCP stream packet/file writer",
+            "emitted": 4,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_e8ada0750256f71f044dfd0bf0b19d4b27e65693b8fee5676cb20e3efef07d3c"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/kidsdaemon/z6DsBZmfMSE3Lst5.c",
+            "module": "z6DsBZmfMSE3Lst5",
+            "role": "RRS application & system backup engine",
+            "emitted": 58,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_422262c7d0987cda595598f648fc57ef41a78b01f8e3b2ef04cc92166b92d1d4"
+            ]
+          }
+        ]
+      },
+      "libMessageHelper.dylib": {
+        "sha256": "6446327526b53f68d97e3e1ba10fde03e025fccef85e22b8ffb61b423f3209fa",
+        "files": [
+          {
+            "file": "Public_KidsAutov4/libMessageHelper.dylib/C_functions.c",
+            "module": "C_functions",
+            "role": "",
+            "emitted": 8,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0a6376f800002dea46e5a54896181174be422ae856517a07b6f5823949793c4a",
+              "ev_17907d90de053be923cffe6b0a428f980e9d7b739018cf5d8bd71138405db526",
+              "ev_1d3b52740bbdac57d1c1f2f5d4ccb286c7d9d32d4d2b30fda726c7c2ad471fba",
+              "ev_4d44e605401d1d02cadc93e86b431c8d8762a29d9956cac601326620d7b24971",
+              "ev_b868a6a236c6af9776ec4fb26e89ac157575dbad6bbaca8015cfdfddb0de14bb",
+              "ev_c02defabd4f53c34ae5ddbab2c9c4604a274c1ad9bddc53584562d0a9ff10d07",
+              "ev_cf659702f723d07ba0a91fe763b3a1fed825f0f9969af78e94c7bb74da9d3c9a"
+            ]
+          },
+          {
+            "file": "Public_KidsAutov4/libMessageHelper.dylib/KtuwJuJP5erAOFPG.c",
+            "module": "KtuwJuJP5erAOFPG",
+            "role": "libMessageHelper Mach port IPC server/client wrapper",
+            "emitted": 26,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_c7328c9572934fbf32efbdf831b63f2f8ee8c83a9c26aab77177d264e4e61ff8"
+            ]
+          }
+        ]
+      }
+    },
+    "com.iosapp.kidschanger": {
+      "KidsExtensions.dylib": {
+        "sha256": "9409e40b3e79576b21398b19df268c041a08abf7056e2a2da312a40d6b4fbd0e",
+        "files": [
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/Anna_Logger.c",
+            "module": "Anna_Logger",
+            "role": "Canonical unobfuscated logger (== ei3p3ulwtB9D8QDVJ00FwXs)",
+            "emitted": 22,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a87ae1323e2b262db232eb3b72f0ee95f9f80138632272e8e69f8ff0d0aa4641"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/Anna_SQLCommand.c",
+            "module": "Anna_SQLCommand",
+            "role": "Canonical unobfuscated SQLite cache cleaner (== DBeY69enMgnnhopO3)",
+            "emitted": 9,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4fcdee28a4a0c5035033cd042e51d4392a84c4b71724af960d04075e4beed0a7"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/Anna_ShareUtils.c",
+            "module": "Anna_ShareUtils",
+            "role": "Canonical unobfuscated shared utility framework (== y4cEY6vyuRuwzvNQum in KidsAutov4)",
+            "emitted": 64,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_6fdd9ecf3c56ef9666096fc2a695b77fb67b4a52291036ed5b2ae61c6bd3503d"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/Anna_Stopwatch.c",
+            "module": "Anna_Stopwatch",
+            "role": "Canonical unobfuscated timer (== AqzAVyeiDOK5E26prdiHnC8)",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_e8fedf1e2517ecbf69b35754c56f36a428fe8daed57d6332fb6aea445b8cf84e"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/Anna_TeleReporter.c",
+            "module": "Anna_TeleReporter",
+            "role": "Canonical unobfuscated Telegram reporting client (== iu1Qt6p7He6ZeroY4oem)",
+            "emitted": 11,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_ee5e1b07d7995f719cf4d889ee37c124d6f1744e313e2a0a8d17da1fb813d44b"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/BundleObject.c",
+            "module": "BundleObject",
+            "role": "",
+            "emitted": 17,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_fb19da2a7ba1f76ae94ecfcfa6a9422e52982273ce8a928881f5cd35223af598"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/KCSettingsManager.c",
+            "module": "KCSettingsManager",
+            "role": "",
+            "emitted": 11,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_84a7528536d414d72a693c6090ddc0cae8d24a217a21cb48a953c365465104e4"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/SubclassHooker.c",
+            "module": "SubclassHooker",
+            "role": "",
+            "emitted": 1,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4d557074df89b8197fbff1236d6c47e905181075d37d51917656da433423ee98"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/UI_Utilities.c",
+            "module": "UI_Utilities",
+            "role": "Canonical unobfuscated UI/toast/screenshot/viewport helper (== qELy5VAkGo4nd35wgqD)",
+            "emitted": 28,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_228991790f60df5cb163b15ef9129f3ea3277a06b7913d940bf4c9fc7313c097"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/KidsExtensions.dylib/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 1,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a5fe8d380fe81828d547d705dfec982f69985039b92a6ba1682842b20884af51"
+            ]
+          }
+        ]
+      },
+      "iOSKidsChanger": {
+        "sha256": "26d3d08d806a1d8cdd11e7a647098800cc5179ecd3a38f165debb89e5ffeb701",
+        "files": [
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/AlertHelpers.c",
+            "module": "AlertHelpers",
+            "role": "",
+            "emitted": 6,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_cff290d8e6e341aa192a00a5d7987cd95cd2a412d4c870dea8395ae44ff007b3"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/AppSelectionViewController.c",
+            "module": "AppSelectionViewController",
+            "role": "",
+            "emitted": 11,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0a46d48a2109af271124d3872a29beb6be1e1570f83babe449a5aa4f3b4d3524"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/BackupManager.c",
+            "module": "BackupManager",
+            "role": "",
+            "emitted": 19,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_f2c4e2f19c383177f07bc41285c6f95e6e581aff3411bd0cf9b9a21ab8b0033c"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/DeviceInfoMan.c",
+            "module": "DeviceInfoMan",
+            "role": "",
+            "emitted": 5,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_6038e90acb1fa3582320a19bb085ec437ca023e49d7fcac9b4b9cc6b83eb3fc0"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/HTTPMethods.c",
+            "module": "HTTPMethods",
+            "role": "",
+            "emitted": 3,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_b9dae82a4bcf6f20c44753677163ac898c8d297d8f78326908802e2f64e91779"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/HelperFunctions.c",
+            "module": "HelperFunctions",
+            "role": "",
+            "emitted": 5,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_af7530aa5a05bd71a2fb8b54f9bc8ba38ccbc939837fa7fe402a8efed87ae009"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCAppDelegate.c",
+            "module": "KCAppDelegate",
+            "role": "",
+            "emitted": 11,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_94bad69f9f8ae6e06c45fa3075dd53b102d27f1c4012ba20ce101f9ffbda79d2"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCLanguageManager.c",
+            "module": "KCLanguageManager",
+            "role": "",
+            "emitted": 12,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_c93341aa41d4845c124d71b2e59291db6c90fb87a4314759718f03491430e2d1"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCOptionsMenuView.c",
+            "module": "KCOptionsMenuView",
+            "role": "",
+            "emitted": 24,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_59022cdd958c4a51ba200510f07e4e46a08cb9020abb8129bc7629988640bf0a"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCRRSManager.c",
+            "module": "KCRRSManager",
+            "role": "",
+            "emitted": 49,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_c5b5fb7c8c50bd3ba2128e465789ae933f3d746fe688c0846e1f3eb48b38fe14"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCRootViewController.c",
+            "module": "KCRootViewController",
+            "role": "",
+            "emitted": 65,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_b859c71400ded699029d5410dbce19413db30b1f3971aeaaf148414cbfd70eb9"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCSettingsManager.c",
+            "module": "KCSettingsManager",
+            "role": "",
+            "emitted": 11,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_23e33cc43545c869cf7636ee1f7d3c23addda201937cdee70428d1e87778292e"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/KCUtilitiesViewController.c",
+            "module": "KCUtilitiesViewController",
+            "role": "",
+            "emitted": 25,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0dfe8bc49d737810da284fbbc38636c038a638b20082413267fc7e7e84593dac"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/SelectionDataManager.c",
+            "module": "SelectionDataManager",
+            "role": "",
+            "emitted": 23,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_a8b4a3022d86ca3380a7fc62b3f246efb4251a1dddf886b18673d1df3f43f981"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/SelectionViewController.c",
+            "module": "SelectionViewController",
+            "role": "",
+            "emitted": 12,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4d89633579e5863a9306447b4840fd56bd975760fbbc043b07083fdf1879ae97"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/ToastManager.c",
+            "module": "ToastManager",
+            "role": "",
+            "emitted": 6,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_9d3aa4a2ea3d2ca28faa438bc97c912f314355784015fc6c7cc90042169c4dcf"
+            ]
+          },
+          {
+            "file": "com.iosapp.kidschanger/iOSKidsChanger/TransitionAnimation.c",
+            "module": "TransitionAnimation",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_d511129841857f57cb937788f10d33f8ff2ac6cd7b96425f8442d2b59e4ef94d"
+            ]
+          }
+        ]
+      },
+      "subdaemon": {
+        "sha256": "d884aad7054c31faf90c5f2246426ccd8e2ec0bf775e21ed0f403781260df784",
+        "files": [
+          {
+            "file": "com.iosapp.kidschanger/subdaemon/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_8819868adef1868ae2af67f1381eb20492e27a7b275182203dd61f03120f4a70",
+              "ev_c25096605e973676cfed6d0fed43d0ea48023c2d498f9bf5ebf040532e414b94"
+            ]
+          }
+        ]
+      }
+    },
+    "com.kids.utilities": {
+      "KidsChanger": {
+        "sha256": "f7958a17ee4a3da504d1b8b8b5791f3f388ee3e05603469e5b739b3c61f59e33",
+        "files": [
+          {
+            "file": "com.kids.utilities/KidsChanger/Kids_AppDelegate.c",
+            "module": "Kids_AppDelegate",
+            "role": "",
+            "emitted": 6,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_8aee0a3a85ff80a4bc885441fe1ef863fe7e4e227072c24852874b00f0eb4b0b"
+            ]
+          },
+          {
+            "file": "com.kids.utilities/KidsChanger/Kids_RootViewController.c",
+            "module": "Kids_RootViewController",
+            "role": "",
+            "emitted": 18,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_9fc50f37e264f386caad71303f1ea686a0517aa7cdc3dc520db49390d4dcc0a3"
+            ]
+          }
+        ]
+      },
+      "KidsSB.dylib": {
+        "sha256": "9a684e0b628a52e7fc74509cc3e12392801e464ec17d6e47cb4ba2521771eaa1",
+        "files": [
+          {
+            "file": "com.kids.utilities/KidsSB.dylib/C_functions.c",
+            "module": "C_functions",
+            "role": "",
+            "emitted": 15,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0b8a55476274bf50d54b14d351ec5d2e005dd41b01ed2ab44af6077f9d3e8b1d",
+              "ev_1294e0eed6173083814cea3d9f6b35cfcda82293fa423e6bcfbd228bbb24c97e",
+              "ev_5bab00f3959f16400a61589712d02822cc8e6a5d34fef1e04f7c9836029d4997",
+              "ev_65124a40ff7e34e56545ca135ec8d641ca6c09792b9f6b3d2ea4eeed81e847ef",
+              "ev_66041244baccd574ab402aefb98a549cb2bb798501d538365c40ca934a898b85",
+              "ev_6839c344fe84fed1c75976d453a1c971b99bef11666eb479a59ca21e0ab9faf9",
+              "ev_6bccff6992786a789206c22b47df3f127090a80892a71afc69b1e52681ec13c9",
+              "ev_6f74b96201f2c8257c4714d1c6932dc0901ce794114309a0f78a6b87b53da16c",
+              "ev_8e1a6af0e858c2eb52499300d41cda639b1a1032638ddc7b239cdfb9fff80d2a",
+              "ev_961be373c7de835f6797c587591f991f029fb0060fb0b37457c36c345431e289",
+              "ev_9c21028dc6ca24956c485db01ed0699e903d10970493654fa24851c3745fc44e",
+              "ev_9ee8c4f7e3dec82c1a0bb2b0c320da2776c05e7d905e9800b3275cc424cfa548",
+              "ev_b37e035d3e37c089427fe45040955e6de1264916143c07099bac9fed2cc45524",
+              "ev_e8b020d5f3d1522321844156f565ba466dd8d234235960c8c648d8588bf9bcb4"
+            ]
+          },
+          {
+            "file": "com.kids.utilities/KidsSB.dylib/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 1,
+            "omitted": 1,
+            "omitted_details": [
+              {
+                "name": "FUN_0000602c",
+                "address": "0x602c",
+                "reason": "loadKilledSSLHooks"
+              }
+            ],
+            "evidence_ids": [
+              "ev_c547bb70888d307672234c9539a9e035950e4fb836be87a15389e1494559db25",
+              "ev_f571b50ff2a2a390036456ed3a31ab096d4720a551e8b4340e83d3a00fd93dcb"
+            ]
+          }
+        ]
+      },
+      "KidsSettings": {
+        "sha256": "dcdd52e256a3f6040e7eda6a58ef94dfecd30c69935aa311c1eaa9be244e9f46",
+        "files": [
+          {
+            "file": "com.kids.utilities/KidsSettings/KidsUtilsRootListController.c",
+            "module": "KidsUtilsRootListController",
+            "role": "",
+            "emitted": 24,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_3a59060d211ae286b822d458d54e78b322b515b6e7a54b8a4c4dc65993219559"
+            ]
+          },
+          {
+            "file": "com.kids.utilities/KidsSettings/KidsUtilsSettings.c",
+            "module": "KidsUtilsSettings",
+            "role": "",
+            "emitted": 7,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_4acf3e2e655cd71962083d6b4421c731d8091b6e25a9f32a8162c577fe9f648f"
+            ]
+          }
+        ]
+      },
+      "KidsUtilsDaemon": {
+        "sha256": "168650558867a776f6cb302eed1c219cfac01cd8596df8f743523a59ccc6c730",
+        "files": [
+          {
+            "file": "com.kids.utilities/KidsUtilsDaemon/C_functions.c",
+            "module": "C_functions",
+            "role": "",
+            "emitted": 13,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_0e1fc2398bc5d8e74395f2ec58d67a021ac00318dfb5ae3c01bc9ff39a1bf507",
+              "ev_281e8ae88d3b48d3322636632392fb385fa3b552959aca176455764081198f83",
+              "ev_37148d129cb80e7a38e823cf503e0250d74cc3f5da1ff20e477bb701c16c5465",
+              "ev_5fa2816589baf620b458514975e30de485bd920f248d76eee381f7ea070d26f8",
+              "ev_654e4b6ec10867f24b0fec012fe3ca8f3abdac653cc87d21cf8c36ec3b9b8d4f",
+              "ev_6af535b899d652fd4062f42c09ba564b29d1fdb488b9d6122541b41b131d34b9",
+              "ev_acfe715118ae2eba540f0f79f7ad80ce4cc8fbe12697933f8162392adcd87ef2",
+              "ev_ba66de8ae977716d28711300ec5226c67196ace8c007eaaff08330fbcd49f85b",
+              "ev_d4f6a4352f120e8f34fbd09c0b3d1de0f09e6d9ebff808fa8d6e53915204b725",
+              "ev_e4a43ab29e9590e58bdf5e46805edf6c6d5c14f18217b6269584c005c6574ebf",
+              "ev_e519ddfbde11b6cfdf13b18c221a9bc8eb59f5f05b5cc4eace3a2198f5ea2e0c",
+              "ev_ef73cf3af78de5fa4bb1445e53c78372911a887ac05b62086f1ae440b3e09f77",
+              "ev_f6d9636154df74886f12ffe6898c327654f54b115ca189cdeb68ecf7b6f87da3"
+            ]
+          },
+          {
+            "file": "com.kids.utilities/KidsUtilsDaemon/PrivateFunctions.c",
+            "module": "PrivateFunctions",
+            "role": "",
+            "emitted": 12,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_919c65013d553223a2e56527b6195ba8e59a81d8bddea3dbdead91403312ce39"
+            ]
+          },
+          {
+            "file": "com.kids.utilities/KidsUtilsDaemon/SubFunctions.c",
+            "module": "SubFunctions",
+            "role": "",
+            "emitted": 2,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_74a126ffa98cc5c3aa72b8922fe32f60d38119a5a7e1ed18389781f33d7b5ab4"
+            ]
+          },
+          {
+            "file": "com.kids.utilities/KidsUtilsDaemon/entrypoints_and_ctors.c",
+            "module": "entrypoints_and_ctors",
+            "role": "",
+            "emitted": 1,
+            "omitted": 0,
+            "omitted_details": [],
+            "evidence_ids": [
+              "ev_2faec8ce1b2e1d9270911838f048b205c03aeb78d7eaccb0f85482c822503470"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

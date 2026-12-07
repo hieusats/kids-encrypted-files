@@ -197,3 +197,10 @@ python3 kids_crypto.py extract-keys /path/to/kidsdaemon --target kidsdaemon
 
 ### Lưu ý khi dùng với build khác
 Các mật khẩu mặc định và địa chỉ bảng key trong `kids_crypto.py` chỉ được xác minh cho build `Public_KidsAutov4_26.10.20-10+rootless_iphoneos-arm64.deb`. Với build khác, nếu bảng key thay đổi, HMAC-SHA256 sẽ báo lỗi rõ ràng thay vì trả dữ liệu rác; khi đó cần kiểm tra lại VA của 3 mảng const (`lengths`, `permIdx`, `encBytes`) trong hàm `sub_100007fa8` (caller của `RNEncryptor`/`RNDecryptor`) hoặc truyền `--password` trực tiếp.
+
+---
+
+## Phân tích toàn bộ KidsDev Repo & Mã giả C (`REA 7.0.0 + Ghidra 12.2`)
+
+- **Báo cáo kiến trúc toàn bộ repo** (`58` stanza `.deb`, `20` Package ID, `16` binary `arm64`, `69` REA Evidence ID, bảng ánh xạ giải obfuscate `Anna_*`, HTTP API `:16688`, TCP `:2702`, Mach IPC/SHM, `libSandy`, `JetsamCTL` re-mod): [`REPORT.md`](./REPORT.md)
+- **Cây mã giả C dịch ngược bằng REA + Ghidra 12.2** (`99` file `.c`, `2,050` hàm nghiệp vụ non-DRM của `Public_KidsAutov4`, `com.iosapp.kidschanger`, `com.kids.utilities`, đã loại trừ thư viện 3rd-party và phần auth/DRM/cookie/SSL-bypass): [`decompiled/README.md`](./decompiled/README.md) & [`decompiled/manifest.json`](./decompiled/manifest.json)
