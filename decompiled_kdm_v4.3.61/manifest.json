@@ -1,0 +1,386 @@
+{
+  "release": "kidsauto/KidsDeviceManager v4.3.61",
+  "archive_sha256": "8e9588f81c4fc03860dc2e9e4faf8a4a59e8d539ef4d0a7e5e80906bdb8aa99d",
+  "toolchain": "REA 7.0.0 (managed PE/CLI parsers) + ILSpyCmd 9.1.0.7988 (ICSharpCode.Decompiler) + Obfuscar inline string restorer",
+  "rea_evidence": {
+    "inspect_desktop_application": "ev_0b365ff5dafe65e432729de8c92e8a5d92d079a13852ffb3bb1b5cada925a597",
+    "Kids_DeviceManager.dll": {
+      "sha256": "c68550465343b3f79c40463f381a1b6fd6b061706873480691e245c8f04af5bd",
+      "managed_artifact": "ev_35a18150e8749d7ccf162ed0f7aefdf906588a77e0bb49a2fbcbf5666a2104ce",
+      "managed_members": "ev_a1ac44f3c87bbf81c66dce147f8d259b0bb71a4f9255b70ac5ffedf5691635df",
+      "managed_native": "ev_0ccf7ffd391003bc91e0ae6909c823d081021927cbe03bb0c99a9489261c0294",
+      "hardening": "ev_11cc5c84e56eeee95d7826da05803650d73bdde4642cc985bd1060c389290a55",
+      "release_exposure": "ev_338516fa0476ce66f405d5cb986f14c6dd76673e4d7b09e99b56874e03f4582c"
+    },
+    "AirPlay.Core2.dll": {
+      "sha256": "0ca65227e1e9512f72d4532de780ecb07ba5e064a40e8ecf6c396107e491777b",
+      "managed_artifact": "ev_ff48d9c3049c3d933287bfb9f73bf1b543ce110d6c4cac781c71c0e8d16a2b29",
+      "managed_members": "ev_f2c2d7b9d43ec508dd6cc5d2cbd3b07c15a87fb2a50cd0df412601d5d2371e34",
+      "managed_native": "ev_b036b8fa669f397d2d6aa45916082b38963510869c4604d34734e0c163a9ef39",
+      "hardening": "ev_f1ea25082db464791b9e029cfd46d7aaeeeb22100e2ac17e018f2f243a7c3042",
+      "release_exposure": "ev_298281f72148247bcb890d2875337ebbc8f6b5ed01a55ef36997c5e04bf3d712"
+    },
+    "Tool/Script_Creator.exe": {
+      "sha256": "38469fda0619dcbee6803969eff083a65c4da306c466d7b313e8d7f7ed1d0fdb",
+      "obfuscator": "ConfuserEx (ConfusedByAttribute; not unpacked)",
+      "managed_artifact": "ev_ac8afc80e585de5d2e3b18e52d17a1972dd553bc6366a0b5200abef2e482c940",
+      "managed_members": "ev_3ca4267e6ba44ef00b292273815cadebbe61977031aada009e06539cf4814e9e",
+      "hardening": "ev_74b1457bf1f3f903ba08d6bae45fee314f3a3a8795ec92850e07cdabf9ae7a41",
+      "release_exposure": "ev_73f5ef3f24d12a12f178ce92fe7d13b7ad6dc62d4abe406b73ecb6340fd6e877"
+    }
+  },
+  "stats": {
+    "airplay_files": 79,
+    "kdm_clean_files": 231,
+    "kdm_clean_omitted_files": [
+      "Kids_DeviceManager.Models/VerifyResult.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.BaseScripts/Cmd_GenAccountFromDomain.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.BaseScripts/Cmd_GetCookies.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.BaseScripts/Cmd_GetVerifyUrlFromEmail.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.BaseScripts/Cmd_SetAccountRegStatus.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.InputScripts/Cmd_GetOTPFrom2FA.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.InputScripts/Cmd_GetOTPFromEmailVar.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.InputScripts/GetOTPFromNumberVar.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/HOTMAIL_GET_ACCEPT_URL_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/HOTMAIL_READ_EMAILS_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/HOTMAIL_REGISTER_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/MAILCHEAP_BUY_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/MAILCHEAP_READ_OTP_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/MAILCHEAP_REFUND_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/MailProviderType.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/SAVE_ACCSTATS_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/SET_ACCERROR_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/SET_ACCUNDONE_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/SHOPCLONE_BUY_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.Commands.SysFunc/SHOPCLONE_READMAIL_CMD.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/KidsHotmailGetAccept.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/KidsHotmailRead.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/KidsHotmailReg.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/MailCheapData.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/MailCheapReader.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/MailCheapRefunds.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/ShopCloneData.cs",
+      "Kids_DeviceManager.Nodify_StateMachine.DataHandler/ShopCloneReader.cs"
+    ],
+    "kdm_clean_redacted_members": 14,
+    "kdm_obf_files": 174,
+    "kdm_obf_omitted_classes": [
+      "_00A0._202D",
+      "_00A0._204D",
+      "_1680._2048"
+    ],
+    "kdm_obf_redacted_members": 33
+  },
+  "obfuscated_core_largest": [
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_2000___2024__TCP_2702_AirPlay_SSH.cs",
+      "symbol": "_2000._2024",
+      "roles": [
+        "TCP_2702",
+        "AirPlay",
+        "SSH",
+        "Proxy",
+        "RRS",
+        "SQLite",
+        "WinForms",
+        "HID"
+      ],
+      "bytes": 824002,
+      "redacted_members": 24
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___202A__TCP_2702_HTTP_16688_AirPlay.cs",
+      "symbol": "_1680._202A",
+      "roles": [
+        "TCP_2702",
+        "HTTP_16688",
+        "AirPlay",
+        "HID"
+      ],
+      "bytes": 88597,
+      "redacted_members": 3
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2022__WinForms.cs",
+      "symbol": "_00A0._2022",
+      "roles": [
+        "WinForms"
+      ],
+      "bytes": 50835,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2024.cs",
+      "symbol": "_1680._2024",
+      "roles": [],
+      "bytes": 37196,
+      "redacted_members": 1
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___206D__TCP_2702_HID.cs",
+      "symbol": "_1680._206D",
+      "roles": [
+        "TCP_2702",
+        "HID"
+      ],
+      "bytes": 35044,
+      "redacted_members": 1
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___204A__HID.cs",
+      "symbol": "_1680._204A",
+      "roles": [
+        "HID"
+      ],
+      "bytes": 32536,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2003__TCP_2702_Proxy_RRS.cs",
+      "symbol": "_1680._2003",
+      "roles": [
+        "TCP_2702",
+        "Proxy",
+        "RRS"
+      ],
+      "bytes": 31845,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2050__SQLite.cs",
+      "symbol": "_00A0._2050",
+      "roles": [
+        "SQLite"
+      ],
+      "bytes": 30711,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___202E__TCP_2702.cs",
+      "symbol": "_00A0._202E",
+      "roles": [
+        "TCP_2702"
+      ],
+      "bytes": 29450,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___202C__TCP_2702.cs",
+      "symbol": "_00A0._202C",
+      "roles": [
+        "TCP_2702"
+      ],
+      "bytes": 27772,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2006__ADB.cs",
+      "symbol": "_00A0._2006",
+      "roles": [
+        "ADB"
+      ],
+      "bytes": 21323,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___206E.cs",
+      "symbol": "_00A0._206E",
+      "roles": [],
+      "bytes": 20877,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2011__WinForms.cs",
+      "symbol": "_00A0._2011",
+      "roles": [
+        "WinForms"
+      ],
+      "bytes": 19166,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2025__WinForms.cs",
+      "symbol": "_00A0._2025",
+      "roles": [
+        "WinForms"
+      ],
+      "bytes": 17521,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2010__TCP_2702_Proxy.cs",
+      "symbol": "_1680._2010",
+      "roles": [
+        "TCP_2702",
+        "Proxy"
+      ],
+      "bytes": 16305,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_2006___2048__TCP_2702.cs",
+      "symbol": "_2006._2048",
+      "roles": [
+        "TCP_2702"
+      ],
+      "bytes": 13646,
+      "redacted_members": 2
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2013__TCP_2702_SSH.cs",
+      "symbol": "_1680._2013",
+      "roles": [
+        "TCP_2702",
+        "SSH"
+      ],
+      "bytes": 13418,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2029__WinForms_HID.cs",
+      "symbol": "_00A0._2029",
+      "roles": [
+        "WinForms",
+        "HID"
+      ],
+      "bytes": 12537,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2052.cs",
+      "symbol": "_1680._2052",
+      "roles": [],
+      "bytes": 12444,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___205E.cs",
+      "symbol": "_00A0._205E",
+      "roles": [],
+      "bytes": 10529,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_2000___2007__HID.cs",
+      "symbol": "_2000._2007",
+      "roles": [
+        "HID"
+      ],
+      "bytes": 10468,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___202A__WinForms.cs",
+      "symbol": "_00A0._202A",
+      "roles": [
+        "WinForms"
+      ],
+      "bytes": 10111,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2022.cs",
+      "symbol": "_1680._2022",
+      "roles": [],
+      "bytes": 10088,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2056.cs",
+      "symbol": "_00A0._2056",
+      "roles": [],
+      "bytes": 9960,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___204E__HID.cs",
+      "symbol": "_00A0._204E",
+      "roles": [
+        "HID"
+      ],
+      "bytes": 8668,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2035.cs",
+      "symbol": "_1680._2035",
+      "roles": [],
+      "bytes": 8655,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2029.cs",
+      "symbol": "_1680._2029",
+      "roles": [],
+      "bytes": 7923,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___202E.cs",
+      "symbol": "_1680._202E",
+      "roles": [],
+      "bytes": 7878,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2057.cs",
+      "symbol": "_00A0._2057",
+      "roles": [],
+      "bytes": 7660,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2001__HID.cs",
+      "symbol": "_1680._2001",
+      "roles": [
+        "HID"
+      ],
+      "bytes": 7078,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_2001___2035__SQLite.cs",
+      "symbol": "_2001._2035",
+      "roles": [
+        "SQLite"
+      ],
+      "bytes": 6972,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2051__AirPlay.cs",
+      "symbol": "_00A0._2051",
+      "roles": [
+        "AirPlay"
+      ],
+      "bytes": 6883,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_2013___2028__Proxy_SQLite.cs",
+      "symbol": "_2013._2028",
+      "roles": [
+        "Proxy",
+        "SQLite"
+      ],
+      "bytes": 6336,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_1680___2028.cs",
+      "symbol": "_1680._2028",
+      "roles": [],
+      "bytes": 6253,
+      "redacted_members": 0
+    },
+    {
+      "file": "Kids_DeviceManager/Obfuscated_Core/_00A0___2002__AirPlay.cs",
+      "symbol": "_00A0._2002",
+      "roles": [
+        "AirPlay"
+      ],
+      "bytes": 6127,
+      "redacted_members": 0
+    }
+  ]
+}
