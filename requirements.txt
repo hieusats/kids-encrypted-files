@@ -1,0 +1,2 @@
+# Optional if the `openssl` CLI is installed in PATH.
+cryptography>=41.0.0
